@@ -1,0 +1,48 @@
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+D:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+E:\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Downloads\DS - ETEC\Programas\Jogo da Forca FINAL BOSS\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao inteligente\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe.config
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\bin\Debug\Jogo_da_Forca_O FIM.pdb
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csprojResolveAssemblyReference.cache
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O_FIM.MainForm.resources
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.csproj.GenerateResource.Cache
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.exe
+C:\Users\ADM\Desktop\1337\Jogo da Forca FINAL BOSS - versao correta\Jogo_da_Forca_O FIM\Jogo_da_Forca_O FIM\obj\Debug\Jogo_da_Forca_O FIM.pdb
